@@ -23,10 +23,6 @@ A modern and elegant boutique website developed for a real fashion business usin
 - CSS Grid
 - Flexbox
 
-## 📸 Website Preview
-
-(Add screenshots below)
-
 ## 👩‍💻 Developed By
 
 Prisha Singh
